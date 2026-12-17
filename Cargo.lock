@@ -33,6 +33,14 @@ dependencies = [
 ]
 
 [[package]]
+name = "sculta-apple"
+version = "0.4.8-dev"
+dependencies = [
+ "sculta-core",
+ "sculta-lang",
+]
+
+[[package]]
 name = "sculta-cad"
 version = "0.1.0"
 dependencies = [

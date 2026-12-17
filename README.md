@@ -65,6 +65,17 @@ EOF
 
 ---
 
+## Native Swift bindings on macOS
+
+This fork includes the `ScultaNative` Swift package. Build its Rust static library from the checkout root before building a Swift app that uses the local package:
+
+```sh
+cargo build --release --locked -p sculta-apple --target-dir target
+swift test
+```
+
+Call `try ScultaEngine.usda(source)` with Sculta-Pipe source to obtain a self-contained, Y-up USD ASCII scene in metres. Evaluation checks the mesh invariants. The Blender AVP companion packages the result as USDZ with USDKit and loads it into RealityKit.
+
 ## For AI Agents
 
 Sculta is designed for drop-in agent use via **MCP**, **CLI**, **Agent Skills**, or **GBNF constrained decoding**:
